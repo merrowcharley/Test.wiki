@@ -29,4 +29,4 @@
 ---
 
 
-<img width="1200" height="400" alt="IMG_20260203_122720" src="https://github.com/user-attachments/assets/ccebd3b1-df29-4694-8fdf-ee7b3cb2477c" />
+
