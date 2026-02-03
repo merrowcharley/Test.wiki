@@ -1,2 +1,1 @@
-<img width="60" height="60" alt="IMG_20260203_122713" src="https://github.com/user-attachments/assets/e4a3c402-6a5b-4939-a3a6-acffd56f3727" />
-Where experienced Computer Engineers come to help like minded individuals.
+<img width="600" height="400" alt="IMG_20260203_122720" src="https://github.com/user-attachments/assets/4d03ebf6-e8b2-4d03-a9f2-49543edafde2" />
