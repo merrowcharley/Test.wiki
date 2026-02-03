@@ -6,7 +6,7 @@ Welcome to the Test wiki!
 
 
 
-[test](https://github.com/fmerrow/Frank-s-Git-Play-Ground.wiki.git)
+[Frank's Playground](https://github.com/fmerrow/Frank-s-Git-Play-Ground.git)
 
 
 
