@@ -1,5 +1,6 @@
 
-# <img width="1200" height="400" alt="IMG_20260203_122720" src="https://github.com/user-attachments/assets/1486868f-3b29-4c81-a6f6-da1ad8079068" />
+# <img width="1536" height="300" alt="file_00000000885c722f89f79f59be0a7c15" src="https://github.com/user-attachments/assets/5dae41a9-6382-4b76-aa60-b1a2e8226a7d" />
+
 
 
 Welcome to the Test wiki!
