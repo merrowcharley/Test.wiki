@@ -7,7 +7,7 @@ Welcome to the Test wiki!
 
 
 
-[Frank's Playground](https://github.com/fmerrow/Frank-s-Git-Play-Ground.git)
+For New Pages, Start Here: [New Page Template]()
 
 
 
