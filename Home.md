@@ -7,7 +7,11 @@ Welcome to the Test wiki!
 
 
 
-For New Pages, Start Here: [New Page Template]()
+> 🧩 **How to create a new page**
+> 1. Open the [Wiki Page Template](New-Page-Template)
+> 2. Click **Edit**
+> 3. Copy all content
+> 4. Create a new page and paste
 
 
 
