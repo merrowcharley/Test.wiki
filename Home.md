@@ -7,7 +7,7 @@ Welcome to the Test wiki!
 
 
 
-For New Pages, Start Here: [New Page Template](https://github.com/merrowcharley/Test.wiki.New Page Template.git)
+For New Pages, Start Here: [New Page Template]()
 
 
 
